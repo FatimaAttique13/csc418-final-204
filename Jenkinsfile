@@ -48,7 +48,7 @@ pipeline {
 
         stage('Manual Approval') {
             steps {
-               timeout(time: 2, unit: 'MINUTES') {
+               timeout(time: 5, unit: 'MINUTES') {
                 input message: 'Approve deployment of ShopCalc?',
                   ok: 'Deploy'
 }
